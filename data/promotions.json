@@ -1,0 +1,111 @@
+{
+  "site": {
+    "url": "https://promotion.rubiworkshop.com/",
+    "monthLabel": "2026. 12",
+    "title": "진행 중인 프로모션 | 루비워크샵",
+    "description": "루비워크샵에서 지금 진행 중인 프로모션. 신규 가입 고객 슈즈 10% 할인, 요헤미티 연말 할인, My QUOC 2026 참여 시 루비워크샵 적립금 10,000 포인트를 한곳에서 확인하세요.",
+    "ogTitle": "진행 중인 프로모션 | 루비워크샵",
+    "ogDescription": "신규 가입 고객 슈즈 10% 할인, 요헤미티 연말 할인, My QUOC 2026 참여 시 10,000 포인트.",
+    "ogImage": "https://promotion.rubiworkshop.com/images/og.jpg",
+    "ogImageAlt": "햇빛 아래 오르막을 달리는 QUOC 슈즈 라이더",
+    "eyebrow": "Promotion",
+    "heading": "Now at Rubi Workshop",
+    "headingKo": "루비워크샵에서 지금 진행 중인 프로모션",
+    "intro": "루비워크샵에서 진행 중인 혜택을 한곳에 모았습니다. 위에서부터 차례로 보시고, 마감이 있는 프로모션은 남은 기간을 함께 확인하세요.",
+    "consult": "https://pf.kakao.com/_NFnBj/chat"
+  },
+  "promotions": [
+    {
+      "id": "new-member-shoes",
+      "active": true,
+      "summary": "신규 가입 고객 슈즈 10% 할인",
+      "label": "New Member",
+      "title": "Welcome Offer",
+      "titleKo": "신규 가입 고객 슈즈 10% 할인",
+      "benefit": { "value": "10", "unit": "%", "label": "슈즈 할인" },
+      "desc": "루비워크샵에 처음 가입하시는 분께 슈즈 10% 할인 혜택을 드립니다. 로드부터 그래블까지, 오래 신을 한 켤레를 처음 고르실 때 쓰시기 좋은 혜택입니다.",
+      "meta": [
+        ["대상", "루비워크샵(rubiworkshop.com) 신규 가입 고객"],
+        ["혜택", "슈즈 10% 할인"],
+        ["기간", "별도 안내 시까지"]
+      ],
+      "start": null,
+      "end": null,
+      "image": {
+        "src": "/images/new-member-shoes.jpg",
+        "alt": "돌길 위에 선 라이더의 QUOC 그래블 슈즈",
+        "w": 1600, "h": 1800,
+        "pos": "50% 62%"
+      },
+      "actions": [
+        { "label": "회원가입하기", "href": "https://rubiworkshop.com/site_join_pattern_choice?back_url=Lw%3D%3D", "solid": true },
+        { "label": "슈즈 보기", "href": "https://rubiworkshop.com/quoc" }
+      ],
+      "terms": [
+        "루비워크샵 온라인몰(rubiworkshop.com)에 새로 가입하신 회원께 적용됩니다.",
+        "할인 적용 조건과 사용 기한은 가입 후 마이페이지에서 확인하실 수 있습니다."
+      ]
+    },
+    {
+      "id": "yohemite-year-end",
+      "active": true,
+      "summary": "요헤미티 연말 할인",
+      "label": "Year-End Sale",
+      "title": "Yohemite Year-End",
+      "titleKo": "요헤미티 연말 할인",
+      "benefit": { "value": "12. 31", "unit": "까지", "label": "연말 할인 기간" },
+      "desc": "겨울 라이딩과 다음 시즌 준비를 위한 요헤미티를 연말 할인가로 만나보세요. 에너지젤, 요헤미티 워터, 단백질 쉐이크를 넉넉히 채워 두기 좋은 때입니다.",
+      "meta": [
+        ["대상", "요헤미티 제품"],
+        ["혜택", "연말 할인가 적용"],
+        ["기간", "2026년 12월 31일까지"]
+      ],
+      "start": null,
+      "end": "2026-12-31",
+      "image": {
+        "src": "https://cdn.imweb.me/upload/S202003259469265a78cc3/6dd44c8a782b9.jpg",
+        "alt": "저지 뒷주머니에서 요헤미티 에너지젤을 꺼내는 라이더",
+        "pos": "50% 50%"
+      },
+      "actions": [
+        { "label": "요헤미티 보기", "href": "https://rubiworkshop.com/nutrition", "solid": true }
+      ],
+      "terms": [
+        "할인가는 루비워크샵 온라인몰 상품 페이지에 표시된 가격 기준입니다.",
+        "기간이 끝나면 정상가로 돌아갑니다."
+      ]
+    },
+    {
+      "id": "my-quoc-2026",
+      "active": true,
+      "summary": "My QUOC 2026 참여 시 10,000 포인트",
+      "label": "Event",
+      "title": "My QUOC 2026",
+      "titleKo": "올해 QUOC와 함께한 한 장면을 보내 주세요",
+      "benefit": { "value": "10,000", "unit": "포인트", "label": "참여하신 모든 분께, 루비워크샵 적립금" },
+      "desc": "올해 QUOC 슈즈를 신고 다녀온 곳의 사진 1~3장과 그 순간의 이야기 하나를 @quoc_korea 인스타그램 DM으로 보내 주세요. 보내주신 이야기는 QUOC Korea 인스타그램에 소개하고, 참여해 주신 모든 분께 10,000 포인트를 드립니다.",
+      "meta": [
+        ["참여", "@quoc_korea 인스타그램 DM"],
+        ["혜택", "루비워크샵 적립금 10,000원, 게시 여부와 관계없이 모든 참여자"],
+        ["마감", "2026년 12월 31일(목) 자정"],
+        ["지급", "접수 확인 후 7일 안에 루비워크샵 회원 계정으로"]
+      ],
+      "start": null,
+      "end": "2026-12-31",
+      "image": {
+        "src": "/images/my-quoc-2026.jpg",
+        "alt": "햇빛 아래 오르막을 달리는 QUOC 슈즈 라이더",
+        "w": 1920, "h": 1280,
+        "pos": "50% 40%"
+      },
+      "actions": [
+        { "label": "참여 방법 보기", "href": "https://quoc.rubiworkshop.com/survey/", "solid": true },
+        { "label": "라이더 스토리 보기", "href": "https://quoc.rubiworkshop.com/myquoc-2026/" }
+      ],
+      "terms": [
+        "적립금은 루비워크샵(rubiworkshop.com) 회원 계정으로 드립니다. 아직 회원이 아니시라면 먼저 가입해 주세요.",
+        "사진은 본인이 직접 찍었거나 게시에 동의를 받은 사진으로 보내 주세요."
+      ]
+    }
+  ]
+}
