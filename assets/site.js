@@ -1,4 +1,4 @@
-/* promotion.rubiworkshop.com
+/* promo.rubiworkshop.com
    1. Status chip: shows the days left (D-n) for promotions with an end date, Korea time.
    2. Promotions whose end date has passed are hidden, even if the page has not been rebuilt yet.
    3. GA4 events: promo_click (button and index clicks), promo_view (banner scrolled into view). */

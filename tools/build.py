@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""promotion.rubiworkshop.com builder.
+"""promo.rubiworkshop.com builder.
 
 Reads data/promotions.json and writes index.html, sitemap.xml and the asset version stamp.
 Promotions with "active": false, or whose "end" date (Korea time) has passed, are left out.

@@ -1,6 +1,6 @@
 # Rubi Workshop Promotion
 
-https://promotion.rubiworkshop.com 루비워크샵에서 지금 진행 중인 프로모션을 배너 형태로 위에서 아래로 보여 주는 페이지입니다.
+https://promo.rubiworkshop.com 루비워크샵에서 지금 진행 중인 프로모션을 배너 형태로 위에서 아래로 보여 주는 페이지입니다.
 
 - 톤: bike.rubiworkshop.com과 같은 서체(영문 Pretendard, 한글 에스코어 드림 4, 굵기 400 하나), 회색 플레이트, 가는 선, 화살표가 붙은 외곽선 버튼.
 - 배너: 회색 카드 한 장에 왼쪽 글, 오른쪽 사진(모바일은 사진이 위). 번호와 라벨, 남은 기간 칩, 제목(영문 + 한글), 큰 혜택 숫자, 대상·혜택·기간 표, 버튼, 유의사항.
@@ -48,4 +48,4 @@ bike.rubiworkshop.com과 같은 측정 ID(`G-JL1KFMCJLL`), content_group `promot
 
 ## 배포
 
-Cloudflare Pages(또는 GitHub Pages)에 이 저장소를 연결하고 빌드 명령 없이 루트 폴더를 그대로 배포합니다. 도메인은 `promotion.rubiworkshop.com`(`CNAME`), DNS에 CNAME 레코드를 추가합니다.
+Cloudflare Pages(또는 GitHub Pages)에 이 저장소를 연결하고 빌드 명령 없이 루트 폴더를 그대로 배포합니다. 도메인은 `promo.rubiworkshop.com`(`CNAME`), DNS에 CNAME 레코드를 추가합니다.
